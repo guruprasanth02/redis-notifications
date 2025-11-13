@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Real-Time Notifications</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #80deea);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h2 {
+      color: #004d40;
+      margin-top: 40px;
+      font-size: 2rem;
+    }
+
+    #notifications {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 30px;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    #notifications li {
+      background-color: #ffffff;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      font-size: 1.1rem;
+      color: #00796b;
+      transition: transform 0.2s ease;
+    }
+
+    #notifications li:hover {
+      transform: scale(1.03);
+    }
+
+    @media (max-width: 600px) {
+      h2 {
+        font-size: 1.5rem;
+      }
+
+      #notifications li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>🔔 Real-Time Notifications</h2>
+  <ul id="notifications"></ul>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script>
+    const socket = io();
+
+    socket.on("notification", (msg) => {
+      const li = document.createElement("li");
+      li.textContent = msg;
+      document.getElementById("notifications").appendChild(li);
+    });
+  </script>
+</body>
+</html>
