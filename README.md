@@ -1,4 +1,4 @@
-# 📢 Real-Time Notifications using Redis, Node.js & Socket.IO
+# 🔔 Real-Time Notifications using Redis, Node.js & Socket.IO
 
 A simple real-time notification system built using Redis Pub/Sub, Node.js (Express), and Socket.IO.
 This project demonstrates how backend events (likes, actions, alerts, etc.) can instantly appear on a client web page without refreshing — using WebSockets.
@@ -147,24 +147,19 @@ This will also appear immediately on the webpage.
 
 This project is open-source and available under the MIT License.
 
-## 🤝 Contributing
-
-Pull requests and suggestions are welcome!
-Feel free to fork this repo and improve the UI or add more features.
-
-If you want, I can also generate:
-✅ A professional GitHub repo description
-✅ LICENSE file
-✅ .gitignore
-✅ Screenshots for the README
-Just tell me!
-
 ## Screenshots
 
 ### Processing Image
-![Processing Image](path/to/processing-image.png)
-*Description: Add a description of the processing image here, e.g., showing the server processing a notification.*
+<p align="center">
+  <img width="1920" height="1033" alt="image (1)" src="https://github.com/user-attachments/assets/37b81329-2d56-42b7-95e2-995721fbb91a" />
+  <br>
+  <em>Showing the server processing a notification</em>
+</p>
 
 ### Output Image
-![Output Image](path/to/output-image.png)
-*Description: Add a description of the output image here, e.g., displaying the notification on the web interface.*
+
+<p align="center">
+  <img width="1915" height="865" alt="image" src="https://github.com/user-attachments/assets/a8d2058b-9b21-4b95-a934-a2026dc8f3b9" />
+  <br>
+  <em>Displaying the notification on the web interface</em>
+</p>
